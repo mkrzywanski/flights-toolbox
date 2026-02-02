@@ -1,0 +1,24 @@
+[versions]
+okhttp = "4.11.0"
+jackson = "3.0.0"
+slf4j = "2.0.11"
+logback = "1.4.14"
+junit = "5.12.0"
+mockito = "5.7.0"
+
+[libraries]
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+jackson-core = { module = "tools.jackson.core:jackson-core", version.ref = "jackson" }
+jackson-databind = { module = "tools.jackson.core:jackson-databind", version.ref = "jackson" }
+slf4j-api = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
+junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+mockito-core = { module = "org.mockito:mockito-core", version.ref = "mockito" }
+mockito-junit-jupiter = { module = "org.mockito:mockito-junit-jupiter", version.ref = "mockito" }
+
+[bundles]
+jackson = ["jackson-core", "jackson-databind"]
+logging = ["slf4j-api", "logback-classic"]
+testing = ["junit-jupiter", "mockito-core", "mockito-junit-jupiter"]

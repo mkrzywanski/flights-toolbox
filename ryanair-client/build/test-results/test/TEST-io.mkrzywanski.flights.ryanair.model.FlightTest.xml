@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="io.mkrzywanski.flights.ryanair.model.FlightTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-02-02T06:40:11.609Z" hostname="michal" time="0.017">
+  <properties/>
+  <testcase name="testFlightEquality()" classname="io.mkrzywanski.flights.ryanair.model.FlightTest" time="0.012"/>
+  <testcase name="testFlightInequality()" classname="io.mkrzywanski.flights.ryanair.model.FlightTest" time="0.002"/>
+  <testcase name="testFlightCreation()" classname="io.mkrzywanski.flights.ryanair.model.FlightTest" time="0.001"/>
+  <testcase name="testFlightToString()" classname="io.mkrzywanski.flights.ryanair.model.FlightTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
